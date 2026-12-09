@@ -33,3 +33,7 @@ jobs:
       # Execute automated tests
       - name: Run tests
         run: python -m pytest -v
+
+      # Build the Docker image
+      - name: Build Docker image
+        run: docker build -t automated-devops-project .
